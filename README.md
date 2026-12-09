@@ -15,6 +15,18 @@ Dla $m\ge1$ przyjmujemy $L=6m-1$, $C=12m^2-1$ oraz $R=6m+1$. Zachodzą $R-L=2$ i
 | `first_crt_intersection` | W badanym torze $U=C+12LR\,t$, przy pierwszych ramionach, $3U+2=LR(36t+1)$ jest półpierwsza dokładnie dla $t=0$. |
 | `H_implies_unbounded_PPP`, `H_implies_unbounded_twins` | Dowolnie duże indeksy PPP i nieograniczone pary bliźniacze, **przy założeniu** `SchinzelH`. |
 
+### Punkt 7 — od PPP do par bliźniaczych
+
+Łańcuch z równania (7.1) w [polskiej wersji pracy](Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf#page=7):
+
+**Hipoteza H ⇒ nieskończenie wiele indeksów PPP ⇔ nieskończenie wiele indeksów specjalnego P₂P₂ ⇒ nieskończenie wiele par bliźniaczych.**
+
+1. **H ⇒ PPP:** hipoteza H daje dowolnie duże indeksy $m$, dla których $L$, $C$ i $R$ są jednocześnie pierwsze (`H_implies_unbounded_PPP`).
+2. **PPP ⇔ specjalne P₂P₂:** dla każdego $m\ge1$ liczba $3C$ jest półpierwsza wtedy i tylko wtedy, gdy $C$ jest pierwsza; $LR$ jest półpierwsza wtedy i tylko wtedy, gdy oba ramiona $L,R$ są pierwsze (`ppp_iff_special_p2p2`).
+3. **Specjalne P₂P₂ ⇒ bliźniaki:** pierwsze ramiona różnią się o 2, a $L=6m-1$ rośnie wraz z $m$. Dowolnie duże indeksy dają więc różne, dowolnie duże pary (`special_implies_right`, `unbounded_right_implies_unbounded_twins`).
+
+**Tylko pierwsza strzałka wymaga hipotezy H.** Środkowa równoważność i ostatnia implikacja są bezwarunkowe. Nie ma tu przejścia wstecz od samych bliźniaków do PPP: pierwszość $C$ jest dodatkowym warunkiem.
+
 | $m$ | $(L,C,R)$ | $(3C,LR)$ | Wynik |
 |---:|:---|:---|:---|
 | 3 | (17, 107, 19) | (321, 323) | PPP; bliźniaki (17, 19). |
@@ -41,6 +53,18 @@ For $m\ge1$, let $L=6m-1$, $C=12m^2-1$, and $R=6m+1$. Then $R-L=2$ and $LR=3C+2$
 | `local_admissibility` | No prime divides every value of the product of the forms: at zero the product is 1. |
 | `first_crt_intersection` | On the specified progression $U=C+12LR\,t$, with prime arms, $3U+2=LR(36t+1)$ is semiprime exactly when $t=0$. |
 | `H_implies_unbounded_PPP`, `H_implies_unbounded_twins` | Arbitrarily large PPP indices and unbounded twin primes, **assuming** `SchinzelH`. |
+
+### Section 7 — from PPP to twin-prime pairs
+
+The chain from equation (7.1) in the [English paper](Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf#page=7):
+
+**Hypothesis H ⇒ infinitely many PPP indices ⇔ infinitely many special P₂P₂ indices ⇒ infinitely many twin-prime pairs.**
+
+1. **H ⇒ PPP:** Hypothesis H gives arbitrarily large indices $m$ for which $L$, $C$, and $R$ are simultaneously prime (`H_implies_unbounded_PPP`).
+2. **PPP ⇔ special P₂P₂:** for each $m\ge1$, $3C$ is semiprime exactly when $C$ is prime, and $LR$ is semiprime exactly when both arms $L,R$ are prime (`ppp_iff_special_p2p2`).
+3. **Special P₂P₂ ⇒ twin primes:** the prime arms differ by 2, and $L=6m-1$ increases with $m$. Arbitrarily large indices therefore give distinct twin-prime pairs with arbitrarily large members (`special_implies_right`, `unbounded_right_implies_unbounded_twins`).
+
+**Only the first arrow requires Hypothesis H.** The middle equivalence and the final implication are unconditional. There is no reverse implication here from twin primes alone to PPP: primality of $C$ is an extra condition.
 
 | $m$ | $(L,C,R)$ | $(3C,LR)$ | Outcome |
 |---:|:---|:---|:---|
