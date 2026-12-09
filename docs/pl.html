@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specjalne semipierwsze P₂P₂ i liczby bliźniacze: dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego — Reguła Krzyża i ścisłe splątanie stanów PPP ⇔ P₂P₂spl. Pierwsze przecięcie CRT i oś kolejności wartości</title>
+<link rel="stylesheet" href="style.css">
+<meta name="citation_title" content="Specjalne semipierwsze P₂P₂ i liczby bliźniacze: dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego — Reguła Krzyża i ścisłe splątanie stanów PPP ⇔ P₂P₂spl. Pierwsze przecięcie CRT i oś kolejności wartości">
+<meta name="citation_author" content="Adam Berger">
+<meta name="citation_publication_date" content="2026/11/22">
+<meta name="citation_pdf_url" content="https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf">
+<meta name="citation_language" content="pl">
+<meta name="description" content="Dowód warunkowy — Wynik o nieskończoności wymaga hipotezy H Schinzela–Sierpińskiego. Nie jest to bezwarunkowy dowód hipotezy liczb pierwszych bliźniaczych. Lean 4.">
+<meta name="keywords" content="liczby pierwsze bliźniacze, semipierwsze, Reguła Krzyża, CRT, Lean 4, formalizacja">
+<link rel="canonical" href="https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html">
+<link rel="alternate" hreflang="pl" href="https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html">
+<link rel="alternate" hreflang="en" href="https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html#article",
+  "url": "https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html",
+  "headline": "Specjalne semipierwsze P₂P₂ i liczby bliźniacze: dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego — Reguła Krzyża i ścisłe splątanie stanów PPP ⇔ P₂P₂spl. Pierwsze przecięcie CRT i oś kolejności wartości",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Berger"
+  },
+  "inLanguage": "pl",
+  "datePublished": "2026-11-22",
+  "abstract": "Rozważamy L(m) = 6m − 1, C(m) = 12m² − 1 i R(m) = 6m + 1, powiązane tożsamością 3C(m) + 2 = L(m)R(m). Dla N m = 3C(m) dowodzimy punktowo, bez żadnych hipotez analitycznych, równoważności (N m , N m + 2) ∈ P₂ × P₂ oraz L(m), C(m), R(m) ∈ P. Podajemy pełną kontrolę lokalną układu: dla q ≥ 5 pierwszego liczba eliminowanych klas modulo q jest równa 3 + (3/q) ∈ {2, 4}, a dla q = 2, 3 wynosi zero. W szczególności układ spełnia przesłanki hipotezy H Schinzela–Sierpińskiego; przy założeniu tej hipotezy wynika nieskończoność specjalnych P₂P₂ i tym samym nieskończoność par pierwszych bliźniaczych 6m − 1, 6m + 1. Dołączamy algebraiczny lemat pierwszego przecięcia CRT i schematyczną oś kolejności wartości.",
+  "keywords": "liczby pierwsze bliźniacze, semipierwsze, Reguła Krzyża, CRT, Lean 4, formalizacja",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Cross of prime number occurrences - prime number geometric exclusion field",
+    "url": "https://doi.org/10.5281/zenodo.24939049",
+    "identifier": "10.5281/zenodo.24939049"
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PPP_Schinzel_H_PL.lean",
+      "inLanguage": "pl",
+      "url": "https://github.com/ber34/Sierpinski-H-p2p2-special-PPP/blob/1297012d0efa9308b1e0957a09fdd91391c4e457/PPP_Schinzel_H_PL.lean",
+      "codeRepository": "https://github.com/ber34/Sierpinski-H-p2p2-special-PPP",
+      "programmingLanguage": "Lean 4",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Berger"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PPP_Schinzel_H_EN.lean",
+      "inLanguage": "en",
+      "url": "https://github.com/ber34/Sierpinski-H-p2p2-special-PPP/blob/1297012d0efa9308b1e0957a09fdd91391c4e457/PPP_Schinzel_H_EN.lean",
+      "codeRepository": "https://github.com/ber34/Sierpinski-H-p2p2-special-PPP",
+      "programmingLanguage": "Lean 4",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Berger"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body><main>
+<nav aria-label="Language"><a href="./">Obie wersje</a><a href="pl.html" hreflang="pl" lang="pl" aria-current="page">Polski</a><a href="en.html" hreflang="en" lang="en">English</a></nav>
+<article>
+<header><h1>Specjalne semipierwsze P₂P₂ i liczby bliźniacze: dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego</h1><p class="subtitle">Reguła Krzyża i ścisłe splątanie stanów PPP ⇔ P₂P₂<sup>spl</sup>. Pierwsze przecięcie CRT i oś kolejności wartości</p>
+<p class="meta"><strong>Adam Berger</strong> · Data manuskryptu: <time datetime="2026-11-22">2026-11-22</time></p></header>
+<p class="status"><strong>Dowód warunkowy.</strong> Wynik o nieskończoności wymaga hipotezy H Schinzela–Sierpińskiego. Nie jest to bezwarunkowy dowód hipotezy liczb pierwszych bliźniaczych.</p>
+<p class="links"><a href="Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf"><strong>PDF (PL)</strong></a><a href="Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf">PDF (EN)</a></p>
+<section><h2>Streszczenie</h2><p>Rozważamy L(m) = 6m − 1, C(m) = 12m² − 1 i R(m) = 6m + 1, powiązane tożsamością 3C(m) + 2 = L(m)R(m). Dla N<sub>m</sub> = 3C(m) dowodzimy punktowo, bez żadnych hipotez analitycznych, równoważności (N<sub>m</sub>, N<sub>m</sub> + 2) ∈ P₂ × P₂ oraz L(m), C(m), R(m) ∈ P. Podajemy pełną kontrolę lokalną układu: dla q ≥ 5 pierwszego liczba eliminowanych klas modulo q jest równa 3 + (3/q) ∈ {2, 4}, a dla q = 2, 3 wynosi zero. W szczególności układ spełnia przesłanki hipotezy H Schinzela–Sierpińskiego; przy założeniu tej hipotezy wynika nieskończoność specjalnych P₂P₂ i tym samym nieskończoność par pierwszych bliźniaczych 6m − 1, 6m + 1. Dołączamy algebraiczny lemat pierwszego przecięcia CRT i schematyczną oś kolejności wartości.</p></section>
+<section><h2>Formalizacja w Lean 4</h2><p>Lean 4 formalizuje wskazane wyniki i implikacje wraz z ich jawnymi przesłankami; nie dowodzi samej hipotezy.</p>
+<ul><li><a href="https://github.com/ber34/Sierpinski-H-p2p2-special-PPP/blob/1297012d0efa9308b1e0957a09fdd91391c4e457/PPP_Schinzel_H_PL.lean" hreflang="pl">PPP_Schinzel_H_PL.lean</a></li><li><a href="https://github.com/ber34/Sierpinski-H-p2p2-special-PPP/blob/1297012d0efa9308b1e0957a09fdd91391c4e457/PPP_Schinzel_H_EN.lean" hreflang="en">PPP_Schinzel_H_EN.lean</a></li></ul></section>
+<section><h2>Cytowanie</h2><p>Berger, A. (2026). <cite>Specjalne semipierwsze P₂P₂ i liczby bliźniacze: dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego — Reguła Krzyża i ścisłe splątanie stanów PPP ⇔ P₂P₂spl. Pierwsze przecięcie CRT i oś kolejności wartości</cite>. <a href="https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html">https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html</a></p>
+<p><a href="https://doi.org/10.5281/zenodo.24939049">Archiwum Zenodo (rekord zbiorczy): 10.5281/zenodo.24939049</a><br>DOI wskazuje na rekord obejmujący obie prace, nie na ten artykuł osobno.</p></section>
+</article>
+</main></body>
+</html>

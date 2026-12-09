@@ -1,5 +1,8 @@
 # Specjalne pary P₂P₂ pod hipotezą H / Special P₂P₂ pairs under Hypothesis H
 
+> **GitHub Pages:** [Polski](https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/pl.html) · [English](https://ber34.github.io/Sierpinski-H-p2p2-special-PPP/en.html) — abstrakty, cytowanie i formalizacja Lean 4 / abstracts, citation, and Lean 4 formalization.
+> **Zenodo — rekord zbiorczy / collection record:** [10.5281/zenodo.24939049](https://doi.org/10.5281/zenodo.24939049).
+
 **Adam Berger** · [Polski](#polski) · [English](#english)
 
 > **Dowód warunkowy / Conditional proof.** Wniosek o nieskończenie wielu specjalnych parach półpierwszych i bliźniakach wymaga hipotezy H Schinzela–Sierpińskiego. Lean sprawdza implikację, nie dowodzi hipotezy H. / Infinitely many special semiprime pairs and twin primes are obtained assuming Schinzel–Sierpiński’s Hypothesis H. Lean checks the implication, not Hypothesis H itself.
