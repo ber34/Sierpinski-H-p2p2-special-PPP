@@ -9,6 +9,15 @@
 
 ## Polski
 
+### Co znajduje się w repozytorium?
+
+| Plik | Zawartość |
+|---|---|
+| [`Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf`](Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf) | Artykuł po polsku: Reguła Krzyża, dopuszczalność lokalna, pierwsze przecięcie CRT i dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego. |
+| [`Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf`](Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf) | Artykuł po angielsku: Reguła Krzyża, dopuszczalność lokalna, pierwsze przecięcie CRT i dowód warunkowy pod hipotezą H Schinzela–Sierpińskiego. |
+| [`PPP_Schinzel_H_PL.lean`](PPP_Schinzel_H_PL.lean) | Formalizacja w Lean 4 z polskimi komentarzami. |
+| [`PPP_Schinzel_H_EN.lean`](PPP_Schinzel_H_EN.lean) | Formalizacja w Lean 4 z angielskimi komentarzami. |
+
 Dla $m\ge1$ przyjmujemy $L=6m-1$, $C=12m^2-1$ oraz $R=6m+1$. Zachodzą $R-L=2$ i $LR=3C+2$. Stan **PPP** oznacza, że wszystkie trzy wartości są pierwsze. Wtedy $(L,R)$ to para bliźniacza, a $(3C,LR)$ to specjalna para **P₂P₂**: każda z tych dwóch liczb ma dokładnie dwa czynniki pierwsze liczone z krotnością. Równoważność dotyczy tej konkretnej konstrukcji, nie dowolnej pary półpierwszych odległych o 2.
 
 | Element | Co jest udowodnione |
@@ -39,14 +48,18 @@ Dla $m\ge1$ przyjmujemy $L=6m-1$, $C=12m^2-1$ oraz $R=6m+1$. Zachodzą $R-L=2$ i
 
 *Rysunek 1 z polskiego PDF-u (strona 5). Oś przedstawia kolejność liczb, nie skalę odległości ani proces powstawania liczb pierwszych.*
 
-| Plik | Zawartość |
-|---|---|
-| [PDF PL](Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf) · [PDF EN](Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf) | Praca: Reguła Krzyża, dopuszczalność lokalna, pierwsze przecięcie CRT i dowód warunkowy. |
-| [Lean PL](PPP_Schinzel_H_PL.lean) · [Lean EN](PPP_Schinzel_H_EN.lean) | Dwie wersje formalizacji z komentarzami w odpowiednim języku. |
-
 **Weryfikacja Lean:** obie wersje sprawdzono w Lean **4.37.0-rc2** z Mathlib `0c200c9b54fe785fbaeea52be8f47c60245788bc`. Obie kompilacje zakończyły się kodem 0 bez ostrzeżeń. Każdy plik dał 19 raportów aksjomatów; w raportach występują tylko standardowe `propext`, `Classical.choice` i `Quot.sound` lub ich podzbiory, bez `sorryAx`. `SchinzelH` jest jawną przesłanką twierdzeń o nieskończoności.
 
 ## English
+
+### What’s in this repository?
+
+| File | Contents |
+|---|---|
+| [`Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf`](Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf) | English paper: Cross Rule, local admissibility, first CRT intersection, and the conditional proof under Schinzel–Sierpiński’s Hypothesis H. |
+| [`Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf`](Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf) | Polish paper: Cross Rule, local admissibility, first CRT intersection, and the conditional proof under Schinzel–Sierpiński’s Hypothesis H. |
+| [`PPP_Schinzel_H_EN.lean`](PPP_Schinzel_H_EN.lean) | Lean 4 formalization with English comments. |
+| [`PPP_Schinzel_H_PL.lean`](PPP_Schinzel_H_PL.lean) | Lean 4 formalization with Polish comments. |
 
 For $m\ge1$, let $L=6m-1$, $C=12m^2-1$, and $R=6m+1$. Then $R-L=2$ and $LR=3C+2$. A **PPP** state means all three values are prime. In that case $(L,R)$ is a twin-prime pair, and $(3C,LR)$ is a special **P₂P₂** pair: each member has exactly two prime factors counted with multiplicity. The equivalence concerns this construction, not arbitrary semiprime pairs at distance 2.
 
@@ -77,10 +90,5 @@ The chain from equation (7.1) in the [English paper](Berger_H_Schinzel_Sierpinsk
 ![Numerical timeline: a PPP triple and its corresponding semiprime pair](grafiki/timeline-en.png)
 
 *Figure 1 from the English PDF (page 4). The axis shows numerical order, not a scale of distances or a process of generating primes.*
-
-| File | Contents |
-|---|---|
-| [English PDF](Berger_H_Schinzel_Sierpinski_special_P2P2_EN.pdf) · [Polish PDF](Berger_H_Schinzel_Sierpinski_specjalne_P2P2.pdf) | Paper: Cross Rule, local admissibility, first CRT intersection, and the conditional proof. |
-| [English Lean](PPP_Schinzel_H_EN.lean) · [Polish Lean](PPP_Schinzel_H_PL.lean) | Two language versions of the formalization. |
 
 **Lean verification:** both files were checked with Lean **4.37.0-rc2** and Mathlib `0c200c9b54fe785fbaeea52be8f47c60245788bc`. Both runs exited 0 with no warnings. Each file produced 19 axiom reports, restricted to standard `propext`, `Classical.choice`, and `Quot.sound`, with no `sorryAx`. `SchinzelH` is an explicit hypothesis of the infinitude results.
